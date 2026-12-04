@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>OncoAgent · Team DatourX · Aethermind 2026 pitch deck</title>
+<style>
+@page{size:1280px 720px;margin:0}
+:root{--bg:#050807;--panel:#0d1411;--line:rgba(140,255,200,.14);--text:#e9f2ed;--t2:#b0c0b7;--muted:#7a8c82;--mint:#17ff88;--teal:#3fd7c4;--amber:#ffc65c;--red:#ff6f61}
+*{box-sizing:border-box}body{margin:0;background:#222;font-family:Inter,"Segoe UI",system-ui,sans-serif;color:var(--text)}
+.s{width:1280px;height:720px;position:relative;overflow:hidden;background:var(--bg);padding:52px 64px 44px;page-break-after:always;display:flex;flex-direction:column;
+background-image:radial-gradient(900px 560px at 75% -15%,rgba(23,255,136,.11),transparent 60%),radial-gradient(circle at 1px 1px,rgba(140,255,200,.06) 1px,transparent 0);background-size:auto,26px 26px}
+.k{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--mint);margin-bottom:10px}
+h1{font-size:64px;line-height:1.02;margin:0;font-weight:600;letter-spacing:-.035em}
+h2{font-size:38px;line-height:1.1;margin:0 0 22px;font-weight:600;letter-spacing:-.025em;max-width:1050px}
+h3{margin:0 0 6px;font-size:17px;font-weight:600}
+p,li{color:var(--t2);font-size:16px;line-height:1.45;margin:0}
+b{color:var(--text)}.m{color:var(--mint)}.a{color:var(--amber)}.r{color:var(--red)}
+.foot{position:absolute;left:64px;right:64px;bottom:20px;display:flex;justify-content:space-between;font-size:11.5px;color:var(--muted)}
+.g{display:grid;gap:14px}.c2{grid-template-columns:1fr 1fr}.c3{grid-template-columns:repeat(3,1fr)}.c4{grid-template-columns:repeat(4,1fr)}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.big{font-size:44px;font-weight:700;letter-spacing:-.03em;color:var(--text);line-height:1;margin-bottom:6px;font-variant-numeric:tabular-nums}
+.src{font-size:11px;color:var(--muted);margin-top:6px}
+ul{margin:0;padding-left:18px}li{margin-bottom:4px}
+.step{display:flex;flex-direction:column;gap:6px}.n{font:600 13px ui-monospace,monospace;color:#04140b;background:var(--mint);width:26px;height:26px;border-radius:50%;display:grid;place-items:center}
+.flow{display:flex;align-items:stretch;gap:8px}.flow .box{flex:1;padding:12px 14px}.arrow{align-self:center;color:var(--mint);font-size:22px}
+table{border-collapse:collapse;width:100%;font-size:14px}td,th{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left;color:var(--t2);vertical-align:top}th{color:var(--muted);font-weight:500;font-size:12px;text-transform:uppercase;letter-spacing:.05em}
+td b{color:var(--text)}.yes{color:var(--mint)}.no{color:var(--red)}
+.lc{display:grid;grid-template-columns:repeat(5,1fr);grid-template-rows:1fr 1fr .72fr;gap:8px;flex:1}
+.lc .box{padding:10px 12px}.lc h3{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--mint);margin-bottom:5px}.lc p,.lc li{font-size:12.6px;line-height:1.38}
+.tag{display:inline-block;font-size:11px;padding:1px 8px;border-radius:99px;border:1px solid rgba(255,198,92,.5);color:var(--amber);margin-left:6px;vertical-align:2px}
+</style></head><body>
+
+<!-- 1 TITLE + PROBLEM HOOK -->
+<section class="s">
+  <div class="k">Aethermind 2026 · Medical &amp; Healthcare · Team DatourX</div>
+  <h1>Onco<span class="m">Agent</span></h1>
+  <p style="font-size:26px;color:var(--text);margin:14px 0 30px;max-width:900px;line-height:1.3">AI decision support that prepares every cancer case for the oncologist: cited evidence, safe doses, matched trials. <span class="m">AI proposes. The doctor decides.</span></p>
+  <div class="g c3" style="margin-top:auto">
+    <div class="box"><div class="big">167,256</div><p>new cancer cases in Bangladesh in 2022, and 116,598 deaths</p><div class="src">GLOBOCAN 2022 (IARC)</div></div>
+    <div class="box"><div class="big">≈ 22</div><p>medical oncologists for the whole country</p><div class="src">Financial Express, Feb 2026</div></div>
+    <div class="box"><div class="big r">≈ 7,600</div><p>new patients per medical oncologist, vs ≈ 137 in the US (rough comparison)</p><div class="src">GLOBOCAN 2022; ACS 2026; ASCO JCO OP 2025</div></div>
+  </div>
+  <div class="foot"><span>Team DatourX · OncoAgent</span><span>1 / 7</span></div>
+</section>
+
+<!-- 2 PROBLEM -->
+<section class="s">
+  <div class="k">The problem</div>
+  <h2>Precision cancer care exists. Bangladesh does not have the specialist hours to apply it to each patient.</h2>
+  <div class="g c2" style="flex:1">
+    <div class="box">
+      <h3>A typical case, done by hand today</h3>
+      <p style="margin-bottom:10px">A lung cancer patient progresses on her targeted drug. Before the next tumour board the oncologist must:</p>
+      <ul><li>read a long molecular (NGS) report, often from a lab abroad</li><li>check guideline options for her exact mutation</li><li>check interactions with her other medicines</li><li>search for recruiting trials</li><li>recalculate doses from weight and kidney function</li></ul>
+      <p style="margin-top:10px"><b>That is 20–30 minutes per case</b> <span class="src">(tumour-board prep, Roche/Northside pilot 2025)</span>, repeated for every patient, by a doctor who already sees hundreds.</p>
+    </div>
+    <div class="g" style="grid-template-rows:repeat(3,1fr)">
+      <div class="box"><h3 class="r">Root cause: specialist time, not knowledge</h3><p>Guidelines, variant databases and trial registries are public. Joining them up for one patient is the slow, manual step.</p></div>
+      <div class="box"><h3 class="a">Result: missed tests and options</h3><p>Even in the US only <b>~45%</b> of NSCLC patients show biomarker testing before first-line therapy. <span class="src">JAMA Netw Open 2025</span></p></div>
+      <div class="box"><h3>Worst outside Dhaka</h3><p>Most specialists work in Dhaka. District hospitals and junior doctors have no expert to check a plan before it reaches the patient.</p></div>
+    </div>
+  </div>
+  <div class="foot"><span>Sources listed on each figure · numbers are context, not OncoAgent results</span><span>2 / 7</span></div>
+</section>
+
+<!-- 3 HOW USERS USE IT -->
+<section class="s">
+  <div class="k">How the oncologist uses OncoAgent</div>
+  <h2>From a new report to a signed tumour-board plan in minutes, with the doctor deciding at every step.</h2>
+  <div class="flow" style="margin-bottom:18px">
+    <div class="box step"><span class="n">1</span><h3>Open the queue</h3><p>New reports and red flags (progression, stale labs, new interacting drugs) are listed per patient.</p></div><span class="arrow">→</span>
+    <div class="box step"><span class="n">2</span><h3>Add the case</h3><p>Paste the de-identified NGS report and labs. Patients are pseudonymous: ID + age band only.</p></div><span class="arrow">→</span>
+    <div class="box step"><span class="n">3</span><h3>Run 9 agents</h3><p>~25 seconds. Response, mutations, missing tests, options, interactions, trials, doses, safety check.</p></div><span class="arrow">→</span>
+    <div class="box step"><span class="n">4</span><h3>Review cards</h3><p>Each card: proposal, patient facts, evidence IDs, confidence, what is uncertain, alternatives.</p></div><span class="arrow">→</span>
+    <div class="box step"><span class="n">5</span><h3>Decide + sign</h3><p>Approve, modify or reject (reason required). Logged in a tamper-evident audit chain; one-page board report.</p></div>
+  </div>
+  <div class="g c3">
+    <div class="box"><h3>Users</h3><p><b>Medical and clinical oncologists</b>, tumour boards, oncology pharmacists, and district doctors who refer cancer patients.</p></div>
+    <div class="box"><h3>Where</h3><p>Web app on any hospital PC or laptop. Bangla summary for patient counselling (planned).</p></div>
+    <div class="box"><h3>Try the flow</h3><p>Static Round 1 mockup with fictional patients:<br><b class="m">oncoagent-mvp.vercel.app</b></p></div>
+  </div>
+  <div class="foot"><span>Decision support for clinicians · not a medical device · every demo patient is fictional</span><span>3 / 7</span></div>
+</section>
+
+<!-- 4 ARCHITECTURE / AI -->
+<section class="s">
+  <div class="k">How it works · system architecture</div>
+  <h2>Not a chatbot wrapper: 8 tested code agents plus 1 language model, checked by a safety-critic.</h2>
+  <div class="g" style="grid-template-columns:1.35fr 1fr;flex:1">
+    <div class="box">
+      <table>
+        <tr><th>#</th><th>Agent</th><th>Does</th><th>Built with</th></tr>
+        <tr><td>1</td><td><b>Sentinel</b></td><td>RECIST 1.1 response, red flags</td><td>code</td></tr>
+        <tr><td>2</td><td><b>Genomic-interpreter</b></td><td>Driver + resistance calls</td><td>CIViC API</td></tr>
+        <tr><td>3</td><td><b>Test-advisor</b></td><td>Missing guideline biomarkers</td><td>code</td></tr>
+        <tr><td>4</td><td><b>Guideline</b></td><td>Ranked options, versioned pack</td><td>curated KB</td></tr>
+        <tr><td>5</td><td><b>Pharmacology-safety</b></td><td>Drug–drug interactions</td><td>label rules</td></tr>
+        <tr><td>6</td><td><b>Trial-matcher</b></td><td>Recruiting trials</td><td>ClinicalTrials.gov v2</td></tr>
+        <tr><td>7</td><td><b>Dose-optimizer</b></td><td>BSA, CrCl, Calvert carboplatin</td><td>unit-tested calculators</td></tr>
+        <tr><td>8</td><td><b class="m">Synthesis</b></td><td>Board pre-read + cards, cites only given IDs</td><td>Claude (LLM)</td></tr>
+        <tr><td>9</td><td><b>Safety-critic</b></td><td>Flags invented trials, stray doses, wrong-line drugs</td><td>code</td></tr>
+      </table>
+    </div>
+    <div class="g" style="grid-template-rows:auto auto 1fr">
+      <div class="box"><h3 class="m">The AI writes language, never numbers</h3><p>Doses come from calculators, trial IDs from the registry, evidence from cited sources. Anything else is flagged.</p></div>
+      <div class="box"><h3>Stack</h3><p>Next.js + TypeScript · Node API routes · PostgreSQL · Claude API (structured output) · CIViC + ClinicalTrials.gov APIs · SHA-256 audit chain · Vercel</p></div>
+      <div class="box"><h3>10-day build plan (Dec 11–20)</h3><p><b>D1–2</b> data model, API, audit store · <b>D3–5</b> code agents + calculators + tests · <b>D6–7</b> LLM synthesis + safety-critic · <b>D8–9</b> wire to this UI, sign-in · <b>D10</b> eval on fictional gold cases, deploy</p></div>
+    </div>
+  </div>
+  <div class="foot"><span>Round 1 repo holds the static mockup and documents only; backend and AI code are written from Dec 11</span><span>4 / 7</span></div>
+</section>
+
+<!-- 5 MARKET -->
+<section class="s">
+  <div class="k">Market &amp; target customers</div>
+  <h2>Start with lung cancer in Bangladesh's cancer hospitals, then every major cancer and every district.</h2>
+  <div class="g c3" style="margin-bottom:14px">
+    <div class="box"><div class="big">167k</div><p><b>TAM</b> · new cancer cases a year in Bangladesh, each needing a treatment plan (GLOBOCAN 2022). ≈ BDT 6.7 crore/yr at BDT 400 per case analysis.<span class="tag">assumption</span></p></div>
+    <div class="box"><div class="big">~30k</div><p><b>SAM</b> · cases seen in public and private cancer centres that order biomarker or NGS tests (lung, breast, colorectal first).<span class="tag">estimate · to validate</span></p></div>
+    <div class="box"><div class="big">3 → 15</div><p><b>SOM</b> · partner hospitals in year 1 → year 3 (Dhaka teaching hospitals, then private cancer centres and divisional hospitals).</p></div>
+  </div>
+  <div class="box" style="flex:1">
+    <table>
+      <tr><th>Today's alternative</th><th>Patient-specific</th><th>Cites evidence</th><th>Safe dose calc</th><th>Affordable in BD</th><th>Gap</th></tr>
+      <tr><td><b>Manual work</b> (guidelines, phone a senior)</td><td class="yes">yes</td><td>partly</td><td>by hand</td><td class="yes">yes</td><td>20–30 min per case; doesn't scale</td></tr>
+      <tr><td><b>Reference tools</b> (UpToDate, NCCN)</td><td class="no">no</td><td class="yes">yes</td><td class="no">no</td><td>costly</td><td>Doctor still joins it up by hand</td></tr>
+      <tr><td><b>Foreign NGS lab reports</b></td><td>mutation only</td><td class="yes">yes</td><td class="no">no</td><td class="no">no</td><td>No local drugs, trials or interactions</td></tr>
+      <tr><td><b>General chatbots</b></td><td>yes</td><td class="no">invents</td><td class="no">unsafe</td><td class="yes">yes</td><td>Hallucinated doses and trials</td></tr>
+      <tr><td><b class="m">OncoAgent</b></td><td class="yes">yes</td><td class="yes">every claim</td><td class="yes">tested code</td><td class="yes">yes</td><td>Doctor signs; full audit</td></tr>
+    </table>
+  </div>
+  <div class="foot"><span>Pain points to be validated in interviews with oncologists during the build phase</span><span>5 / 7</span></div>
+</section>
+
+<!-- 6 LEAN CANVAS -->
+<section class="s" style="padding-top:40px">
+  <div class="k">Lean canvas · business model</div>
+  <div class="lc">
+    <div class="box" style="grid-row:1/3"><h3>Problem</h3><ul><li>≈ 7,600 new patients per medical oncologist</li><li>20–30 min manual prep per complex case</li><li>Missed biomarker tests, interactions and trials</li><li>No expert check outside Dhaka</li></ul></div>
+    <div class="box"><h3>Solution</h3><ul><li>9-agent case analysis in ~25 s</li><li>Cited, explainable cards</li><li>Tested dose calculators</li><li>Doctor signs; audit log</li></ul></div>
+    <div class="box" style="grid-row:1/3"><h3>Unique value</h3><p><b>A tumour-board-ready plan for every patient in minutes, where every claim is cited and every dose is calculated, never guessed.</b></p><p style="margin-top:8px">AI proposes. The doctor decides.</p></div>
+    <div class="box"><h3>Unfair advantage</h3><ul><li>Safety-critic architecture (AI never writes numbers)</li><li>Local drug list, prices and trial geography</li><li>Hash-chained audit trail hospitals can trust</li></ul></div>
+    <div class="box" style="grid-row:1/3"><h3>Customers</h3><ul><li><b>Early adopters:</b> oncology departments of Dhaka teaching hospitals and private cancer centres</li><li>Molecular and NGS labs</li><li>District hospitals that refer cancer patients</li><li>Later: South Asian markets</li></ul></div>
+    <div class="box"><h3>Key metrics</h3><ul><li>Cases analysed / month</li><li>Minutes saved per case</li><li>% cards approved unchanged</li><li>Critic flags caught</li></ul></div>
+    <div class="box"><h3>Channels</h3><ul><li>Pilot via oncology societies and teaching hospitals</li><li>Lab partnerships (report add-on)</li><li>CME workshops for young oncologists</li></ul></div>
+    <div class="box" style="grid-column:1/3"><h3>Cost structure</h3><p>LLM ≈ US$0.065 per case (≈ BDT 8, measured) · cloud hosting in Bangladesh · knowledge-pack curation by a clinical pharmacist · security and regulatory work · small founding team.</p></div>
+    <div class="box" style="grid-column:3/6"><h3>Revenue streams <span class="tag">planned pricing · assumption</span></h3><p><b>Hospital plan</b> BDT 25,000/month per department (up to 150 cases) · <b>Pay-per-case</b> BDT 400 for small clinics · <b>Lab add-on</b> BDT 300 per NGS report interpreted · <b>Free tier</b> for public hospitals, funded by CSR and grants.<br><b class="m">Unit economics:</b> 150 cases cost ≈ BDT 1,200 in AI + ≈ BDT 3,000 hosting and support → ≈ 83% gross margin per department.</p></div>
+  </div>
+  <div class="foot"><span>Pricing is a plan to test with pilot hospitals, not traction</span><span>6 / 7</span></div>
+</section>
+
+<!-- 7 SDG + GROWTH -->
+<section class="s">
+  <div class="k">UN SDG impact · go-to-market</div>
+  <h2>SDG 3.4 and 3.c: more cancer patients get a guideline-complete plan, from the doctors Bangladesh already has.</h2>
+  <div class="g c2" style="margin-bottom:14px">
+    <div class="box"><h3 class="m">Target 3.4 · reduce premature deaths from NCDs (incl. cancer) by one third</h3><p>Indicator 3.4.1. Right test → right drug → right dose, sooner. <b>We measure:</b> % of NSCLC patients with guideline-complete biomarker testing before first-line therapy; time from report to signed plan.</p></div>
+    <div class="box"><h3 class="m">Target 3.c · health workforce in developing countries</h3><p>Indicator 3.c.1. Multiplies each oncologist's capacity. <b>We measure:</b> prep minutes per case (goal: 25 → under 10); cases per oncologist-hour; district cases reviewed remotely.</p></div>
+  </div>
+  <div class="g c4" style="flex:1">
+    <div class="box"><h3>Dec 2026</h3><p>10-day build: working MVP for lung cancer, evaluated on fictional gold cases.</p></div>
+    <div class="box"><h3>Months 1–8</h3><p>Interviews and silent-mode pilot with 1–2 Dhaka hospitals; ethics approval; DGDA classification; data kept in Bangladesh.</p></div>
+    <div class="box"><h3>Months 8–14</h3><p>Paid launch with 3 hospitals; breast cancer; PDF report upload; Bangla patient summaries.</p></div>
+    <div class="box"><h3>Months 14–30</h3><p>15 hospitals and labs, colorectal, district referral network, then India and Nepal.</p></div>
+  </div>
+  <div class="foot"><span>Team DatourX · AI প্রস্তাব দেয়, ডাক্তার সিদ্ধান্ত নেন।</span><span>7 / 7</span></div>
+</section>
+</body></html>
