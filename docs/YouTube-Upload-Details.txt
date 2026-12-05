@@ -1,0 +1,99 @@
+YOUTUBE UPLOAD DETAILS - OncoAgent (Team DatourX, Aethermind 2026)
+===================================================================
+
+FILE TO UPLOAD
+  C:\Users\USER\oncoagent-mvp\docs\OncoAgent-Video-Pitch.mp4
+
+THUMBNAIL
+  C:\Users\USER\oncoagent-mvp\docs\YouTube-Thumbnail.png
+  (Custom thumbnails need a verified YouTube account. If the button is greyed out, skip it.)
+
+
+TITLE  (copy this line)
+-------------------------------------------------------------------
+OncoAgent: Cancer Case Preparation for Oncologists in Bangladesh | Team DatourX | Aethermind 2026
+
+
+DESCRIPTION  (copy everything between the lines)
+-------------------------------------------------------------------
+OncoAgent prepares every cancer case for the oncologist. It reads the reports, checks guidelines, drug interactions, clinical trials and doses, and puts the result on cards with their sources. The doctor approves, changes or rejects each one. AI proposes. The doctor decides.
+
+Bangladesh has about 22 medical oncologists for around 167,000 new cancer cases a year. Preparing one complex case by hand takes 20 to 30 minutes. OncoAgent is built to cut that to under 10, starting with lung cancer.
+
+Team DatourX - Aethermind 2026 National Innovation Challenge, Medical and Healthcare category.
+UN SDG targets 3.4 and 3.c.
+
+Live demo: https://oncoagent-mvp.vercel.app
+Source code: https://github.com/yusufhasanaditta/oncoagent-mvp
+
+Chapters
+0:00 Introduction
+0:30 How it works today, by hand
+0:49 Nine agents, one case
+1:14 System architecture
+1:33 Recommendation cards and dose
+1:50 Safety-critic, audit log and tech stack
+2:08 Live demo walkthrough
+2:25 UN SDG 3.4 and 3.c
+2:45 Future plan
+
+All patients in this video are fictional. OncoAgent is decision support for clinicians and is not medical advice.
+
+Credits
+Narration: AI voice (Microsoft Edge text-to-speech).
+Music: "Masking the Masters" by Eugenio Mininni, Mixkit.
+Sound effects: Mixkit.
+Statistics: GLOBOCAN 2022 (IARC), Financial Express (Feb 2026).
+
+#OncoAgent #Aethermind2026 #HealthTech #Bangladesh
+-------------------------------------------------------------------
+
+
+TAGS  (paste into "Tags", under "Show more")
+-------------------------------------------------------------------
+OncoAgent, Team DatourX, Aethermind 2026, BRAC University Computer Club, cancer care, oncology, Bangladesh, health technology, clinical decision support, precision oncology, lung cancer, SDG 3, UN SDG 3.4, medical innovation, healthcare startup
+
+
+SETTINGS TO PICK ON THE UPLOAD SCREENS
+-------------------------------------------------------------------
+Details page
+  Audience ............ "No, it's not made for kids"
+  Age restriction ..... No
+  Paid promotion ...... leave unticked
+
+  Show more:
+  Altered content ..... "No" (nothing shows a real person or a real event; the AI voice is disclosed in the description and on screen)
+  Captions ............ the captions are already burned into the video, so nothing to upload
+  Language ............ English
+  Category ............ Science & Technology
+  Licence ............. Standard YouTube Licence
+  Comments ............ On (or Off if you prefer)
+
+Video elements page
+  Skip (no end screen or cards needed)
+
+Checks page
+  Wait for "No issues found". Mixkit music is free to use, so there should be no copyright claim.
+
+Visibility page
+  Choose UNLISTED   <-- the rulebook requires unlisted, not private and not public
+  Then copy the video link and paste it into the submission form.
+
+After it is uploaded, open the link in a private/incognito window to check that it plays for someone who is not signed in.
+
+
+GOOGLE DRIVE (pitch deck PDF)
+-------------------------------------------------------------------
+File: C:\Users\USER\oncoagent-mvp\docs\OncoAgent-Pitch-Deck.pdf   (7 pages)
+1. drive.google.com > New > File upload > pick the PDF.
+2. Right-click the file > Share > General access > "Anyone with the link" > Viewer.
+3. Copy link, paste into the submission form.
+4. Test the link in an incognito window.
+
+
+THE FOUR LINKS FOR THE SUBMISSION
+-------------------------------------------------------------------
+Pitch deck (Drive) ... (your Drive link)
+Video (YouTube) ...... (your unlisted YouTube link)
+GitHub ............... https://github.com/yusufhasanaditta/oncoagent-mvp
+Live demo ............ https://oncoagent-mvp.vercel.app
