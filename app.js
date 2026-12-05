@@ -1,9 +1,13 @@
-// Frontend-only mockup: fixed fictional data, no network calls, no AI.
-const views = ["queue", "case", "cards", "audit", "report"];
+// Static front end: fixed fictional data, no network calls.
+const views = ["overview", "queue", "case", "cards", "audit", "report"];
+const crumbs = { overview: "Overview", queue: "Decision queue", case: "Patient record · P-001", cards: "Recommendations · P-001", audit: "Audit log", report: "Tumour-board report" };
 function show() {
-  const v = views.includes(location.hash.slice(1)) ? location.hash.slice(1) : "queue";
+  const h = location.hash.slice(1);
+  const v = views.includes(h) ? h : null;
+  document.body.classList.toggle("auth", !v);
   views.forEach(n => document.getElementById("v-" + n).classList.toggle("on", n === v));
   document.querySelectorAll("[data-nav]").forEach(a => a.classList.toggle("on", a.dataset.nav === v));
+  if (v) document.getElementById("crumb").textContent = crumbs[v];
   window.scrollTo(0, 0);
 }
 addEventListener("hashchange", show); show();

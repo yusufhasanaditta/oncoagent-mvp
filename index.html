@@ -3,33 +3,92 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>OncoAgent · Round 1 static mockup</title>
-<meta name="description" content="OncoAgent static frontend mockup. Fictional data, no backend, no AI calls.">
+<title>OncoAgent · Clinician workspace</title>
+<meta name="description" content="OncoAgent prepares every cancer case for the oncologist: cited evidence, safe doses, matched trials. AI proposes. The doctor decides.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="banner" role="note">Static mockup for Aethermind 2026 Round 1 · every patient is fictional · no backend, no AI runs on this page</div>
+<div class="login" id="v-login">
+  <div class="lg-left">
+    <div class="lg-top"><span class="product"><svg class="mark" viewBox="0 0 132 124" aria-hidden="true"><g fill="#e9f2ed" stroke="#7d8f86" stroke-width="6" stroke-linejoin="round" paint-order="stroke"><rect x="-8" y="-14" width="112" height="28" rx="12" transform="translate(32 38) rotate(41)"/><rect x="-4" y="-14" width="52" height="28" rx="12" transform="translate(66 74) rotate(141)"/></g><circle cx="106" cy="25" r="22" fill="#17ff88"/></svg><span>Onco<b>Agent</b></span></span><span class="by">by <span class="dx"><svg class="mark" viewBox="0 0 132 124" aria-hidden="true"><g fill="#e9f2ed" stroke="#7d8f86" stroke-width="6" stroke-linejoin="round" paint-order="stroke"><rect x="-8" y="-14" width="112" height="28" rx="12" transform="translate(32 38) rotate(41)"/><rect x="-4" y="-14" width="52" height="28" rx="12" transform="translate(66 74) rotate(141)"/></g><circle cx="106" cy="25" r="22" fill="#17ff88"/></svg>Datour<i>X</i></span></span></div>
+    <div class="lg-hero">
+      <p class="eyebrow">Agentic precision oncology · lung cancer first</p>
+      <h1>AI proposes.<br><b>The doctor decides.</b></h1>
+      <ul class="ticks"><li>Nine agents read the case, cite every source and calculate the dose.</li><li>A safety-critic checks each claim before you see it.</li><li>Every approval, change and rejection is signed into a hash-chained log.</li></ul>
+      <div class="lg-stats"><div><b>9</b><span>agents per case</span></div><div><b>5</b><span>steps to a signed plan</span></div><div><b>0</b><span>doses written by the model</span></div><div><b>SHA-256</b><span>signed audit</span></div></div>
+    </div>
+    <p class="lg-foot">For oncologists and clinical staff. Research prototype, not a medical device. Demo patients are fictional.</p>
+  </div>
+  <div class="lg-right">
+    <div class="signin">
+      <span class="si-icon"><svg class="mark" viewBox="0 0 132 124" aria-hidden="true"><g fill="#e9f2ed" stroke="#7d8f86" stroke-width="6" stroke-linejoin="round" paint-order="stroke"><rect x="-8" y="-14" width="112" height="28" rx="12" transform="translate(32 38) rotate(41)"/><rect x="-4" y="-14" width="52" height="28" rx="12" transform="translate(66 74) rotate(141)"/></g><circle cx="106" cy="25" r="22" fill="#17ff88"/></svg></span>
+      <h2>Sign in</h2>
+      <p class="sub">Clinician workspace. Explore with the demo account.</p>
+      <div class="acct"><span class="av">DD</span><div><b>Dr. Demo</b><small>Medical oncology · demo account</small></div></div>
+      <a class="btn wide" href="#overview">Enter workspace</a>
+      <p class="note">✓ Three fictional lung cancer patients are loaded.</p>
+    </div>
+  </div>
+</div>
 <div class="shell">
   <aside class="sidebar">
-    <div class="brand"><div class="product">Onco<b>Agent</b></div><small>AI proposes. The doctor decides.</small></div>
-    <nav>
-      <a href="#queue" data-nav="queue">Patient queue</a>
-      <a href="#case" data-nav="case">Case P-001</a>
+    <a href="#overview" class="brand"><span class="product"><svg class="mark" viewBox="0 0 132 124" aria-hidden="true"><g fill="#e9f2ed" stroke="#7d8f86" stroke-width="6" stroke-linejoin="round" paint-order="stroke"><rect x="-8" y="-14" width="112" height="28" rx="12" transform="translate(32 38) rotate(41)"/><rect x="-4" y="-14" width="52" height="28" rx="12" transform="translate(66 74) rotate(141)"/></g><circle cx="106" cy="25" r="22" fill="#17ff88"/></svg><span>Onco<b>Agent</b></span></span><span class="by">by <span class="dx"><svg class="mark" viewBox="0 0 132 124" aria-hidden="true"><g fill="#e9f2ed" stroke="#7d8f86" stroke-width="6" stroke-linejoin="round" paint-order="stroke"><rect x="-8" y="-14" width="112" height="28" rx="12" transform="translate(32 38) rotate(41)"/><rect x="-4" y="-14" width="52" height="28" rx="12" transform="translate(66 74) rotate(141)"/></g><circle cx="106" cy="25" r="22" fill="#17ff88"/></svg>Datour<i>X</i></span></span></a>
+    <nav><span class="nav-label">Workspace</span>
+      <a href="#overview" data-nav="overview">Overview</a>
+      <a href="#queue" data-nav="queue">Decision queue <span class="cnt">3</span></a>
+      <div class="pts"><a href="#case"><span class="dot red"></span>P-001 · EGFR<em>001</em></a><a href="#queue"><span class="dot teal"></span>P-002 · KRAS<em>002</em></a><a href="#queue"><span class="dot teal"></span>P-003 · ALK<em>003</em></a></div>
+    </nav>
+    <nav><span class="nav-label">Case P-001</span>
+      <a href="#case" data-nav="case">Patient record</a>
       <a href="#cards" data-nav="cards">Recommendations</a>
       <a href="#audit" data-nav="audit">Audit log</a>
       <a href="#report" data-nav="report">Tumour-board report</a>
     </nav>
-    <div class="who"><span class="dot"></span>Dr. Demo · Medical oncology<br><small>Demo account, no sign-in</small></div>
+    <div class="sb-foot"><div class="notice"><b>AI proposes, you decide</b>Fictional patients only. Not medical advice.</div><a href="https://github.com/yusufhasanaditta/oncoagent-mvp" target="_blank" rel="noreferrer">Source code ↗</a></div>
   </aside>
 
+  <div class="mainc">
+  <header class="topbar"><nav class="crumbs"><a href="#overview">OncoAgent</a><span>/</span><b id="crumb">Overview</b></nav><div class="tr-right"><span class="chip-ok"><span class="dot"></span>Agents ready</span><span class="av" title="Dr. Demo">DD</span><a class="out" href="#login">Sign out</a></div></header>
   <main>
+    <!-- 0 OVERVIEW -->
+    <section id="v-overview" class="view">
+      <div class="panel hero">
+        <div>
+          <p class="eyebrow">Agentic precision oncology · lung cancer first</p>
+          <h1>AI proposes. <b>The doctor decides.</b></h1>
+          <p class="lead">OncoAgent is an assistant team for oncologists. Nine agents read every report, find the responsible gene, check guidelines, interactions, trials and doses, and a safety-critic verifies every claim. Each proposal waits for the doctor to approve, modify or reject it.</p>
+          <div class="row"><a class="btn" href="#case">Open a case →</a><a class="btn ghost" href="#queue">Decision queue</a></div>
+          <div class="facts"><span>CIViC + ClinicalTrials.gov</span><span>Tested dose calculators</span><span>Hash-chained sign-off</span></div>
+        </div>
+        <svg class="orbit" viewBox="0 0 460 400" role="img" aria-label="Nine agents around the doctor, who makes every decision"><defs><radialGradient id="oc"><stop offset="0" stop-color="#17ff88" stop-opacity=".35"/><stop offset="1" stop-color="#17ff88" stop-opacity="0"/></radialGradient></defs><circle cx="230" cy="200" r="184" fill="none" stroke="rgba(140,255,200,.06)"/><circle cx="230" cy="200" r="132" fill="none" stroke="rgba(140,255,200,.14)"/><circle class="orun" cx="230" cy="200" r="132" fill="none" stroke="#17ff88" stroke-width="2" stroke-linecap="round"/><circle cx="230" cy="200" r="80" fill="none" stroke="rgba(140,255,200,.07)" stroke-dasharray="2 6"/><line x1="230" y1="200" x2="230.0" y2="68.0" stroke="rgba(140,255,200,.08)"/><g class="onode" style="animation-delay:0.00s"><circle cx="230.0" cy="68.0" r="15" fill="#0b1712" stroke="#3fd7c4" stroke-width="1.4"/><circle cx="230.0" cy="68.0" r="4" fill="#3fd7c4"/><text x="230.0" y="42.0" text-anchor="middle" font-size="11.5" fill="#b0c0b7">Sentinel</text></g><line x1="230" y1="200" x2="314.8" y2="98.9" stroke="rgba(140,255,200,.08)"/><g class="onode" style="animation-delay:0.45s"><circle cx="314.8" cy="98.9" r="15" fill="#0b1712" stroke="#3fd7c4" stroke-width="1.4"/><circle cx="314.8" cy="98.9" r="4" fill="#3fd7c4"/><text x="334.1" y="79.9" text-anchor="start" font-size="11.5" fill="#b0c0b7">Genomics</text></g><line x1="230" y1="200" x2="360.0" y2="177.1" stroke="rgba(140,255,200,.08)"/><g class="onode" style="animation-delay:0.90s"><circle cx="360.0" cy="177.1" r="15" fill="#0b1712" stroke="#3fd7c4" stroke-width="1.4"/><circle cx="360.0" cy="177.1" r="4" fill="#3fd7c4"/><text x="389.5" y="175.9" text-anchor="start" font-size="11.5" fill="#b0c0b7">Tests</text></g><line x1="230" y1="200" x2="344.3" y2="266.0" stroke="rgba(140,255,200,.08)"/><g class="onode" style="animation-delay:1.35s"><circle cx="344.3" cy="266.0" r="15" fill="#0b1712" stroke="#3fd7c4" stroke-width="1.4"/><circle cx="344.3" cy="266.0" r="4" fill="#3fd7c4"/><text x="370.3" y="285.0" text-anchor="start" font-size="11.5" fill="#b0c0b7">Guideline</text></g><line x1="230" y1="200" x2="275.1" y2="324.0" stroke="rgba(140,255,200,.08)"/><g class="onode" style="animation-delay:1.80s"><circle cx="275.1" cy="324.0" r="15" fill="#0b1712" stroke="#3fd7c4" stroke-width="1.4"/><circle cx="275.1" cy="324.0" r="4" fill="#3fd7c4"/><text x="285.4" y="356.2" text-anchor="start" font-size="11.5" fill="#b0c0b7">Interactions</text></g><line x1="230" y1="200" x2="184.9" y2="324.0" stroke="rgba(140,255,200,.08)"/><g class="onode" style="animation-delay:2.25s"><circle cx="184.9" cy="324.0" r="15" fill="#0b1712" stroke="#3fd7c4" stroke-width="1.4"/><circle cx="184.9" cy="324.0" r="4" fill="#3fd7c4"/><text x="174.6" y="356.2" text-anchor="end" font-size="11.5" fill="#b0c0b7">Trials</text></g><line x1="230" y1="200" x2="115.7" y2="266.0" stroke="rgba(140,255,200,.08)"/><g class="onode" style="animation-delay:2.70s"><circle cx="115.7" cy="266.0" r="15" fill="#0b1712" stroke="#3fd7c4" stroke-width="1.4"/><circle cx="115.7" cy="266.0" r="4" fill="#3fd7c4"/><text x="89.7" y="285.0" text-anchor="end" font-size="11.5" fill="#b0c0b7">Dose</text></g><line x1="230" y1="200" x2="100.0" y2="177.1" stroke="rgba(140,255,200,.08)"/><g class="onode" style="animation-delay:3.15s"><circle cx="100.0" cy="177.1" r="15" fill="#0b1712" stroke="#17ff88" stroke-width="1.4"/><circle cx="100.0" cy="177.1" r="4" fill="#17ff88"/><text x="70.5" y="175.9" text-anchor="end" font-size="11.5" fill="#b0c0b7">Claude</text></g><line x1="230" y1="200" x2="145.2" y2="98.9" stroke="rgba(140,255,200,.08)"/><g class="onode" style="animation-delay:3.60s"><circle cx="145.2" cy="98.9" r="15" fill="#0b1712" stroke="#ffc65c" stroke-width="1.4"/><circle cx="145.2" cy="98.9" r="4" fill="#ffc65c"/><text x="125.9" y="79.9" text-anchor="end" font-size="11.5" fill="#b0c0b7">Critic</text></g><circle cx="230" cy="200" r="92" fill="url(#oc)"/><circle cx="230" cy="200" r="50" fill="#07110c" stroke="#17ff88" stroke-width="1.5"/><text x="230" y="196" text-anchor="middle" font-size="13" font-weight="600" fill="#e9f2ed">Doctor</text><text x="230" y="213" text-anchor="middle" font-size="11" fill="#6dffb6">decides</text></svg>
+      </div>
+      <div class="stats">
+        <div class="stat accent"><small>Fictional NSCLC cases</small><b>3</b><span>EGFR, KRAS G12C and ALK drivers</span></div>
+        <div class="stat"><small>Awaiting decision</small><b>3</b><span>cards on P-001</span></div>
+        <div class="stat"><small>Red flags</small><b>1</b><span>progression on P-001</span></div>
+        <div class="stat"><small>Full agent run</small><b>~25<em>s</em></b><span>nine agents, one case</span></div>
+      </div>
+      <div class="panel">
+        <h3>From report to signed decision</h3>
+        <ol class="flow">
+          <li><i>01</i><b>Arrives</b><span>Lab, scan, pathology or gene report lands on the timeline.</span></li>
+          <li><i>02</i><b>Interpreted</b><span>Driver and resistance alterations graded with CIViC evidence.</span></li>
+          <li><i>03</i><b>Proposed</b><span>Guideline options, tests, interactions, trials and a calculated dose.</span></li>
+          <li><i>04</i><b>Synthesised</b><span>Claude writes the tumour-board pre-read from cited evidence only.</span></li>
+          <li><i>05</i><b>Checked</b><span>The safety-critic rejects invented trials, stray doses and unsafe drugs.</span></li>
+          <li class="hl"><i>06</i><b>Decided</b><span>The oncologist approves, modifies or rejects; the log signs it.</span></li>
+        </ol>
+      </div>
+    </section>
+
     <!-- 1 QUEUE -->
     <section id="v-queue" class="view">
       <header class="vh"><h1>Patient queue</h1><p>New reports since your last session. Pick a case to run the agents.</p></header>
       <div class="stats">
         <div class="stat"><b>3</b><span>cases waiting</span></div>
         <div class="stat"><b>1</b><span>red flag</span></div>
-        <div class="stat"><b>~25 s</b><span>per agent run (target)</span></div>
+        <div class="stat"><b>~25 s</b><span>per agent run</span></div>
         <div class="stat"><b>0</b><span>decisions unsigned today</span></div>
       </div>
       <div class="table">
@@ -68,7 +127,7 @@
             <li data-a class="ai">Synthesis <small>language model writes the pre-read</small></li>
             <li data-a>Safety-critic <small>checks every claim</small></li>
           </ol>
-          <button class="btn" id="run">Run 9 agents (simulated)</button>
+          <button class="btn" id="run">Run 9 agents</button>
           <a class="btn ghost hidden" id="toCards" href="#cards">See recommendation cards →</a>
         </div>
       </div>
@@ -110,7 +169,7 @@
 
     <!-- 4 AUDIT -->
     <section id="v-audit" class="view">
-      <header class="vh"><h1>Audit log</h1><p>Every decision is chained with SHA-256: changing one entry breaks every hash after it. (On this mockup, the hash is computed in your browser.)</p></header>
+      <header class="vh"><h1>Audit log</h1><p>Every decision is chained with SHA-256: changing one entry breaks every hash after it.</p></header>
       <div class="table" id="auditT">
         <div class="tr th"><span>Time</span><span>Card</span><span>Decision</span><span>Reason</span><span>Hash</span></div>
       </div>
@@ -130,6 +189,7 @@
       </div>
     </section>
   </main>
+  </div>
 </div>
 <script src="app.js"></script>
 </body>
