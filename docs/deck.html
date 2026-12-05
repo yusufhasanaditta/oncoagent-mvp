@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>OncoAgent · Team DatourX · Aethermind 2026 pitch deck</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
 <style>
 @page{size:1280px 720px;margin:0}
 :root{--bg:#050807;--panel:#0d1411;--line:rgba(140,255,200,.14);--text:#e9f2ed;--t2:#b0c0b7;--muted:#7a8c82;--mint:#17ff88;--teal:#3fd7c4;--amber:#ffc65c;--red:#ff6f61}
@@ -25,13 +26,20 @@ td b{color:var(--text)}.yes{color:var(--mint)}.no{color:var(--red)}
 .lc{display:grid;grid-template-columns:repeat(5,1fr);grid-template-rows:1fr 1fr .72fr;gap:8px;flex:1}
 .lc .box{padding:10px 12px}.lc h3{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--mint);margin-bottom:5px}.lc p,.lc li{font-size:12.6px;line-height:1.38}
 .tag{display:inline-block;font-size:11px;padding:1px 8px;border-radius:99px;border:1px solid rgba(255,198,92,.5);color:var(--amber);margin-left:6px;vertical-align:2px}
+.s::before{content:"";position:absolute;left:0;top:0;right:0;height:3px;background:linear-gradient(90deg,var(--mint),var(--teal) 45%,transparent)}
+.s::after{content:"OncoAgent  ·  Team DatourX";position:absolute;right:64px;top:30px;font:700 13px Inter;letter-spacing:.02em;color:var(--muted)}
+.s{background-image:radial-gradient(900px 560px at 85% -15%,rgba(23,255,136,.11),transparent 60%),radial-gradient(700px 500px at -5% 110%,rgba(63,215,196,.08),transparent 60%),radial-gradient(circle at 1px 1px,rgba(140,255,200,.05) 1px,transparent 0)}
+.box{box-shadow:0 18px 40px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.04)}
+.n,.mono{font-family:"JetBrains Mono",ui-monospace,monospace}
+.shot{border-radius:12px;border:1px solid rgba(140,255,200,.25);box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 60px rgba(23,255,136,.12);display:block}
 </style></head><body>
 
 <!-- 1 TITLE + PROBLEM HOOK -->
 <section class="s">
   <div class="k">Aethermind 2026 · Medical &amp; Healthcare · Team DatourX</div>
-  <h1>Onco<span class="m">Agent</span></h1>
-  <p style="font-size:26px;color:var(--text);margin:14px 0 30px;max-width:900px;line-height:1.3">AI decision support that prepares every cancer case for the oncologist: cited evidence, safe doses, matched trials. <span class="m">AI proposes. The doctor decides.</span></p>
+  <h1 style="font-size:84px">Onco<span class="m">Agent</span></h1>
+  <img class="shot" src="img/cards1.png" style="position:absolute;right:64px;top:80px;width:560px;transform:perspective(1400px) rotateY(-12deg) rotateX(3deg)">
+  <p style="font-size:26px;color:var(--text);margin:14px 0 30px;max-width:600px;line-height:1.3">AI decision support that prepares every cancer case for the oncologist: cited evidence, safe doses, matched trials. <span class="m">AI proposes. The doctor decides.</span></p>
   <div class="g c3" style="margin-top:auto">
     <div class="box"><div class="big">167,256</div><p>new cancer cases in Bangladesh in 2022, and 116,598 deaths</p><div class="src">GLOBOCAN 2022 (IARC)</div></div>
     <div class="box"><div class="big">≈ 22</div><p>medical oncologists for the whole country</p><div class="src">Financial Express, Feb 2026</div></div>
@@ -71,10 +79,10 @@ td b{color:var(--text)}.yes{color:var(--mint)}.no{color:var(--red)}
     <div class="box step"><span class="n">4</span><h3>Review cards</h3><p>Each card: proposal, patient facts, evidence IDs, confidence, what is uncertain, alternatives.</p></div><span class="arrow">→</span>
     <div class="box step"><span class="n">5</span><h3>Decide + sign</h3><p>Approve, modify or reject (reason required). Logged in a tamper-evident audit chain; one-page board report.</p></div>
   </div>
-  <div class="g c3">
+  <div class="g c3" style="flex:1">
     <div class="box"><h3>Users</h3><p><b>Medical and clinical oncologists</b>, tumour boards, oncology pharmacists, and district doctors who refer cancer patients.</p></div>
     <div class="box"><h3>Where</h3><p>Web app on any hospital PC or laptop. Bangla summary for patient counselling (planned).</p></div>
-    <div class="box"><h3>Try the flow</h3><p>Static Round 1 mockup with fictional patients:<br><b class="m">oncoagent-mvp.vercel.app</b></p></div>
+    <div class="box" style="display:flex;flex-direction:column"><h3>Try the flow</h3><p>Static Round 1 mockup with fictional patients: <b class="m">oncoagent-mvp.vercel.app</b></p><div style="flex:1;margin-top:10px;border-radius:10px;overflow:hidden;border:1px solid var(--line);background:url(img/queue.png) top left/cover"></div></div>
   </div>
   <div class="foot"><span>Decision support for clinicians · not a medical device · every demo patient is fictional</span><span>3 / 7</span></div>
 </section>
@@ -140,7 +148,7 @@ td b{color:var(--text)}.yes{color:var(--mint)}.no{color:var(--red)}
     <div class="box" style="grid-row:1/3"><h3>Customers</h3><ul><li><b>Early adopters:</b> oncology departments of Dhaka teaching hospitals and private cancer centres</li><li>Molecular and NGS labs</li><li>District hospitals that refer cancer patients</li><li>Later: South Asian markets</li></ul></div>
     <div class="box"><h3>Key metrics</h3><ul><li>Cases analysed / month</li><li>Minutes saved per case</li><li>% cards approved unchanged</li><li>Critic flags caught</li></ul></div>
     <div class="box"><h3>Channels</h3><ul><li>Pilot via oncology societies and teaching hospitals</li><li>Lab partnerships (report add-on)</li><li>CME workshops for young oncologists</li></ul></div>
-    <div class="box" style="grid-column:1/3"><h3>Cost structure</h3><p>LLM ≈ US$0.065 per case (≈ BDT 8, measured) · cloud hosting in Bangladesh · knowledge-pack curation by a clinical pharmacist · security and regulatory work · small founding team.</p></div>
+    <div class="box" style="grid-column:1/3"><h3>Cost structure</h3><p>LLM ≈ US$0.065 per case (≈ BDT 8, estimated from API prices) · cloud hosting in Bangladesh · knowledge-pack curation by a clinical pharmacist · security and regulatory work · small founding team.</p></div>
     <div class="box" style="grid-column:3/6"><h3>Revenue streams <span class="tag">planned pricing · assumption</span></h3><p><b>Hospital plan</b> BDT 25,000/month per department (up to 150 cases) · <b>Pay-per-case</b> BDT 400 for small clinics · <b>Lab add-on</b> BDT 300 per NGS report interpreted · <b>Free tier</b> for public hospitals, funded by CSR and grants.<br><b class="m">Unit economics:</b> 150 cases cost ≈ BDT 1,200 in AI + ≈ BDT 3,000 hosting and support → ≈ 83% gross margin per department.</p></div>
   </div>
   <div class="foot"><span>Pricing is a plan to test with pilot hospitals, not traction</span><span>6 / 7</span></div>
@@ -154,11 +162,15 @@ td b{color:var(--text)}.yes{color:var(--mint)}.no{color:var(--red)}
     <div class="box"><h3 class="m">Target 3.4 · reduce premature deaths from NCDs (incl. cancer) by one third</h3><p>Indicator 3.4.1. Right test → right drug → right dose, sooner. <b>We measure:</b> % of NSCLC patients with guideline-complete biomarker testing before first-line therapy; time from report to signed plan.</p></div>
     <div class="box"><h3 class="m">Target 3.c · health workforce in developing countries</h3><p>Indicator 3.c.1. Multiplies each oncologist's capacity. <b>We measure:</b> prep minutes per case (goal: 25 → under 10); cases per oncologist-hour; district cases reviewed remotely.</p></div>
   </div>
-  <div class="g c4" style="flex:1">
+  <div class="g c4">
     <div class="box"><h3>Dec 2026</h3><p>10-day build: working MVP for lung cancer, evaluated on fictional gold cases.</p></div>
     <div class="box"><h3>Months 1–8</h3><p>Interviews and silent-mode pilot with 1–2 Dhaka hospitals; ethics approval; DGDA classification; data kept in Bangladesh.</p></div>
     <div class="box"><h3>Months 8–14</h3><p>Paid launch with 3 hospitals; breast cancer; PDF report upload; Bangla patient summaries.</p></div>
     <div class="box"><h3>Months 14–30</h3><p>15 hospitals and labs, colorectal, district referral network, then India and Nepal.</p></div>
+  </div>
+  <div class="box" style="margin-top:auto;margin-bottom:14px;display:flex;align-items:center;justify-content:space-between;padding:22px 28px;border-color:rgba(23,255,136,.35);background:linear-gradient(100deg,rgba(23,255,136,.10),rgba(13,20,17,.9) 60%)">
+    <div><div style="font:700 30px Inter;letter-spacing:-.02em">AI proposes. <span class="m">The doctor decides.</span></div><p style="margin-top:6px">Team DatourX · Aethermind 2026 · Medical &amp; Healthcare</p></div>
+    <div style="text-align:right;font:600 14px 'JetBrains Mono',monospace;line-height:1.7;color:var(--t2)"><span class="m">oncoagent-mvp.vercel.app</span><br>github.com/yusufhasanaditta/oncoagent-mvp</div>
   </div>
   <div class="foot"><span>Team DatourX · AI প্রস্তাব দেয়, ডাক্তার সিদ্ধান্ত নেন।</span><span>7 / 7</span></div>
 </section>

@@ -50,7 +50,8 @@ It is plain HTML, CSS and JavaScript. Open `index.html` in a browser, or serve t
 ## AI and third-party tools used (rule 7.2)
 
 - **Claude Code (Anthropic)** helped write the mockup code, the pitch deck layout, the video script and this README.
-- **Microsoft Edge TTS (edge-tts, AI voice)** made the narration of the video pitch; the video is labelled "AI voice" on screen. The video was assembled with FFmpeg from screen captures of this mockup and the deck.
+- **Microsoft Edge TTS (edge-tts, AI voice)** made the narration of the video pitch; the video is labelled "AI voice" on screen for its whole length. The video was built with **HyperFrames** (HTML motion graphics rendered to MP4) and FFmpeg, using screen captures of this mockup.
+- **Music and sound effects** in the video: "Masking the Masters" by Eugenio Mininni and whoosh/impact effects from **Mixkit** (Mixkit free licence).
 - **Data in the mockup** is fictional and was written for this demo.
 - **Statistics** in the deck come from GLOBOCAN 2022 (IARC), Financial Express (Feb 2026), the American Cancer Society (2026), ASCO JCO Oncology Practice (2025), JAMA Network Open (2025), and a Roche/Northside Hospital pilot summary (2025). Sources are named next to each figure.
 - **Planned external APIs** (from 11 December): Anthropic Claude API, CIViC, ClinicalTrials.gov API v2.
