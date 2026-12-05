@@ -36,14 +36,13 @@
     <a href="#overview" class="brand"><span class="product"><svg class="mark" viewBox="0 0 132 124" aria-hidden="true"><g fill="#e9f2ed" stroke="#7d8f86" stroke-width="6" stroke-linejoin="round" paint-order="stroke"><rect x="-8" y="-14" width="112" height="28" rx="12" transform="translate(32 38) rotate(41)"/><rect x="-4" y="-14" width="52" height="28" rx="12" transform="translate(66 74) rotate(141)"/></g><circle cx="106" cy="25" r="22" fill="#17ff88"/></svg><span>Onco<b>Agent</b></span></span><span class="by">by <span class="dx"><svg class="mark" viewBox="0 0 132 124" aria-hidden="true"><g fill="#e9f2ed" stroke="#7d8f86" stroke-width="6" stroke-linejoin="round" paint-order="stroke"><rect x="-8" y="-14" width="112" height="28" rx="12" transform="translate(32 38) rotate(41)"/><rect x="-4" y="-14" width="52" height="28" rx="12" transform="translate(66 74) rotate(141)"/></g><circle cx="106" cy="25" r="22" fill="#17ff88"/></svg>Datour<i>X</i></span></span></a>
     <nav><span class="nav-label">Workspace</span>
       <a href="#overview" data-nav="overview">Overview</a>
-      <a href="#queue" data-nav="queue">Decision queue <span class="cnt">3</span></a>
-      <div class="pts"><a href="#case"><span class="dot red"></span>P-001 · EGFR<em>001</em></a><a href="#queue"><span class="dot teal"></span>P-002 · KRAS<em>002</em></a><a href="#queue"><span class="dot teal"></span>P-003 · ALK<em>003</em></a></div>
+      <a href="#queue" data-nav="queue">Decision queue <span class="cnt" id="qcount">9</span></a>
+      <a href="#patients" data-nav="patients">Patients</a>
+      <div class="pts" id="navPts"></div>
     </nav>
-    <nav><span class="nav-label">Case P-001</span>
-      <a href="#case" data-nav="case">Patient record</a>
-      <a href="#cards" data-nav="cards">Recommendations</a>
+    <nav><span class="nav-label">Records</span>
       <a href="#audit" data-nav="audit">Audit log</a>
-      <a href="#report" data-nav="report">Tumour-board report</a>
+      <a href="#how" data-nav="how">How it works</a>
     </nav>
     <div class="sb-foot"><div class="notice"><b>AI proposes, you decide</b>Fictional patients only. Not medical advice.</div><a href="https://github.com/yusufhasanaditta/oncoagent-mvp" target="_blank" rel="noreferrer">Source code ↗</a></div>
   </aside>
@@ -58,15 +57,15 @@
           <p class="eyebrow">Agentic precision oncology · lung cancer first</p>
           <h1>AI proposes. <b>The doctor decides.</b></h1>
           <p class="lead">OncoAgent is an assistant team for oncologists. Nine agents read every report, find the responsible gene, check guidelines, interactions, trials and doses, and a safety-critic verifies every claim. Each proposal waits for the doctor to approve, modify or reject it.</p>
-          <div class="row"><a class="btn" href="#case">Open a case →</a><a class="btn ghost" href="#queue">Decision queue</a></div>
+          <div class="row"><a class="btn" href="#patient/P-001">Open a case →</a><a class="btn ghost" href="#queue">Decision queue</a></div>
           <div class="facts"><span>CIViC + ClinicalTrials.gov</span><span>Tested dose calculators</span><span>Hash-chained sign-off</span></div>
         </div>
         <svg class="orbit" viewBox="0 0 460 400" role="img" aria-label="Nine agents around the doctor, who makes every decision"><defs><radialGradient id="oc"><stop offset="0" stop-color="#17ff88" stop-opacity=".35"/><stop offset="1" stop-color="#17ff88" stop-opacity="0"/></radialGradient></defs><circle cx="230" cy="200" r="184" fill="none" stroke="rgba(140,255,200,.06)"/><circle cx="230" cy="200" r="132" fill="none" stroke="rgba(140,255,200,.14)"/><circle class="orun" cx="230" cy="200" r="132" fill="none" stroke="#17ff88" stroke-width="2" stroke-linecap="round"/><circle cx="230" cy="200" r="80" fill="none" stroke="rgba(140,255,200,.07)" stroke-dasharray="2 6"/><line x1="230" y1="200" x2="230.0" y2="68.0" stroke="rgba(140,255,200,.08)"/><g class="onode" style="animation-delay:0.00s"><circle cx="230.0" cy="68.0" r="15" fill="#0b1712" stroke="#3fd7c4" stroke-width="1.4"/><circle cx="230.0" cy="68.0" r="4" fill="#3fd7c4"/><text x="230.0" y="42.0" text-anchor="middle" font-size="11.5" fill="#b0c0b7">Sentinel</text></g><line x1="230" y1="200" x2="314.8" y2="98.9" stroke="rgba(140,255,200,.08)"/><g class="onode" style="animation-delay:0.45s"><circle cx="314.8" cy="98.9" r="15" fill="#0b1712" stroke="#3fd7c4" stroke-width="1.4"/><circle cx="314.8" cy="98.9" r="4" fill="#3fd7c4"/><text x="334.1" y="79.9" text-anchor="start" font-size="11.5" fill="#b0c0b7">Genomics</text></g><line x1="230" y1="200" x2="360.0" y2="177.1" stroke="rgba(140,255,200,.08)"/><g class="onode" style="animation-delay:0.90s"><circle cx="360.0" cy="177.1" r="15" fill="#0b1712" stroke="#3fd7c4" stroke-width="1.4"/><circle cx="360.0" cy="177.1" r="4" fill="#3fd7c4"/><text x="389.5" y="175.9" text-anchor="start" font-size="11.5" fill="#b0c0b7">Tests</text></g><line x1="230" y1="200" x2="344.3" y2="266.0" stroke="rgba(140,255,200,.08)"/><g class="onode" style="animation-delay:1.35s"><circle cx="344.3" cy="266.0" r="15" fill="#0b1712" stroke="#3fd7c4" stroke-width="1.4"/><circle cx="344.3" cy="266.0" r="4" fill="#3fd7c4"/><text x="370.3" y="285.0" text-anchor="start" font-size="11.5" fill="#b0c0b7">Guideline</text></g><line x1="230" y1="200" x2="275.1" y2="324.0" stroke="rgba(140,255,200,.08)"/><g class="onode" style="animation-delay:1.80s"><circle cx="275.1" cy="324.0" r="15" fill="#0b1712" stroke="#3fd7c4" stroke-width="1.4"/><circle cx="275.1" cy="324.0" r="4" fill="#3fd7c4"/><text x="285.4" y="356.2" text-anchor="start" font-size="11.5" fill="#b0c0b7">Interactions</text></g><line x1="230" y1="200" x2="184.9" y2="324.0" stroke="rgba(140,255,200,.08)"/><g class="onode" style="animation-delay:2.25s"><circle cx="184.9" cy="324.0" r="15" fill="#0b1712" stroke="#3fd7c4" stroke-width="1.4"/><circle cx="184.9" cy="324.0" r="4" fill="#3fd7c4"/><text x="174.6" y="356.2" text-anchor="end" font-size="11.5" fill="#b0c0b7">Trials</text></g><line x1="230" y1="200" x2="115.7" y2="266.0" stroke="rgba(140,255,200,.08)"/><g class="onode" style="animation-delay:2.70s"><circle cx="115.7" cy="266.0" r="15" fill="#0b1712" stroke="#3fd7c4" stroke-width="1.4"/><circle cx="115.7" cy="266.0" r="4" fill="#3fd7c4"/><text x="89.7" y="285.0" text-anchor="end" font-size="11.5" fill="#b0c0b7">Dose</text></g><line x1="230" y1="200" x2="100.0" y2="177.1" stroke="rgba(140,255,200,.08)"/><g class="onode" style="animation-delay:3.15s"><circle cx="100.0" cy="177.1" r="15" fill="#0b1712" stroke="#17ff88" stroke-width="1.4"/><circle cx="100.0" cy="177.1" r="4" fill="#17ff88"/><text x="70.5" y="175.9" text-anchor="end" font-size="11.5" fill="#b0c0b7">Claude</text></g><line x1="230" y1="200" x2="145.2" y2="98.9" stroke="rgba(140,255,200,.08)"/><g class="onode" style="animation-delay:3.60s"><circle cx="145.2" cy="98.9" r="15" fill="#0b1712" stroke="#ffc65c" stroke-width="1.4"/><circle cx="145.2" cy="98.9" r="4" fill="#ffc65c"/><text x="125.9" y="79.9" text-anchor="end" font-size="11.5" fill="#b0c0b7">Critic</text></g><circle cx="230" cy="200" r="92" fill="url(#oc)"/><circle cx="230" cy="200" r="50" fill="#07110c" stroke="#17ff88" stroke-width="1.5"/><text x="230" y="196" text-anchor="middle" font-size="13" font-weight="600" fill="#e9f2ed">Doctor</text><text x="230" y="213" text-anchor="middle" font-size="11" fill="#6dffb6">decides</text></svg>
       </div>
       <div class="stats">
         <div class="stat accent"><small>Fictional NSCLC cases</small><b>3</b><span>EGFR, KRAS G12C and ALK drivers</span></div>
-        <div class="stat"><small>Awaiting decision</small><b>3</b><span>cards on P-001</span></div>
-        <div class="stat"><small>Red flags</small><b>1</b><span>progression on P-001</span></div>
+        <div class="stat"><small>Awaiting decision</small><b id="ovPending">9</b><span>cards across 3 patients</span></div>
+        <div class="stat"><small>Red flags</small><b>1</b><span>progression · Rahela K.</span></div>
         <div class="stat"><small>Full agent run</small><b>~25<em>s</em></b><span>nine agents, one case</span></div>
       </div>
       <div class="panel">
@@ -82,115 +81,22 @@
       </div>
     </section>
 
-    <!-- 1 QUEUE -->
-    <section id="v-queue" class="view">
-      <header class="vh"><h1>Patient queue</h1><p>New reports since your last session. Pick a case to run the agents.</p></header>
-      <div class="stats">
-        <div class="stat"><b>3</b><span>cases waiting</span></div>
-        <div class="stat"><b>1</b><span>red flag</span></div>
-        <div class="stat"><b>~25 s</b><span>per agent run</span></div>
-        <div class="stat"><b>0</b><span>decisions unsigned today</span></div>
-      </div>
-      <div class="table">
-        <div class="tr th"><span>Case</span><span>Diagnosis</span><span>New since last visit</span><span>Status</span><span></span></div>
-        <div class="tr"><span class="mono">P-001</span><span>NSCLC stage IV · EGFR ex19del</span><span>CT shows progression; NGS report arrived</span><span class="pill red">Progression</span><a class="btn" href="#case">Open</a></div>
-        <div class="tr"><span class="mono">P-002</span><span>NSCLC stage IV · KRAS G12C</span><span>Creatinine 9 days old</span><span class="pill amber">Lab stale</span><a class="btn ghost" href="#case">Open</a></div>
-        <div class="tr"><span class="mono">P-003</span><span>NSCLC stage IIIB · ALK fusion</span><span>New medicine: carbamazepine</span><span class="pill amber">Interaction</span><a class="btn ghost" href="#case">Open</a></div>
-      </div>
-    </section>
-
-    <!-- 2 CASE -->
-    <section id="v-case" class="view">
-      <header class="vh"><h1>P-001 · F · 55–59 y · NSCLC adenocarcinoma, stage IV</h1><p>Pseudonymous ID and age band only. The AI never sees a name or address.</p></header>
-      <div class="grid2">
-        <div class="panel">
-          <h3>Patient record</h3>
-          <dl>
-            <dt>Line of therapy</dt><dd>1st line osimertinib, 14 months</dd>
-            <dt>RECIST 1.1</dt><dd>Sum of diameters 41 → 58 mm (+41%) · <b class="t-red">progressive disease</b></dd>
-            <dt>NGS (pasted report)</dt><dd>EGFR exon 19 deletion · EGFR C797S (new) · TP53</dd>
-            <dt>Weight · height</dt><dd>54 kg · 152 cm</dd>
-            <dt>Creatinine</dt><dd>0.8 mg/dL · 3 days old</dd>
-            <dt>Current medicines</dt><dd>Amlodipine, omeprazole</dd>
-          </dl>
-        </div>
-        <div class="panel">
-          <h3>Agent run</h3>
-          <ol class="agents" id="agents">
-            <li data-a>Sentinel <small>RECIST response, red flags</small></li>
-            <li data-a>Genomic-interpreter <small>CIViC evidence</small></li>
-            <li data-a>Test-advisor <small>missing biomarkers</small></li>
-            <li data-a>Guideline <small>ranked options, versioned pack</small></li>
-            <li data-a>Pharmacology-safety <small>drug interactions</small></li>
-            <li data-a>Trial-matcher <small>ClinicalTrials.gov</small></li>
-            <li data-a>Dose-optimizer <small>BSA, CrCl, Calvert</small></li>
-            <li data-a class="ai">Synthesis <small>language model writes the pre-read</small></li>
-            <li data-a>Safety-critic <small>checks every claim</small></li>
-          </ol>
-          <button class="btn" id="run">Run 9 agents</button>
-          <a class="btn ghost hidden" id="toCards" href="#cards">See recommendation cards →</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- 3 CARDS -->
-    <section id="v-cards" class="view">
-      <header class="vh"><h1>Recommendation cards · P-001</h1><p>Each card shows its evidence. Approve, modify or reject. A reason is required to modify or reject.</p></header>
-      <div class="cards">
-        <article class="card" data-card="1">
-          <div class="ch"><span class="pill mint">Leading option</span><span class="conf">Confidence: moderate</span></div>
-          <h3>Platinum doublet: carboplatin + pemetrexed</h3>
-          <p class="why"><b>Why:</b> progression on osimertinib with an on-target EGFR C797S resistance call; no contraindication found.</p>
-          <div class="dose"><span>Carboplatin AUC 5 <b>460 mg</b></span><span>Pemetrexed 500 mg/m² <b>750 mg</b></span><span class="muted">BSA 1.51 m² · CrCl 67.7 mL/min · from calculator, not the AI</span></div>
-          <p class="ev">Evidence: <code>pt:recist</code> <code>civic:EID-C797S</code> <code>kb:nsclc-egfr-2L</code> <code>calc:calvert</code></p>
-          <p class="unc"><b>Uncertain:</b> tissue re-biopsy not done; ctDNA only. <b>Would change if:</b> MET amplification found.</p>
-          <div class="critic ok">Safety-critic: passed · 0 flags</div>
-          <div class="act"><button data-d="approve" class="btn">Approve</button><button data-d="modify" class="btn ghost">Modify</button><button data-d="reject" class="btn ghost">Reject</button></div>
-        </article>
-        <article class="card" data-card="2">
-          <div class="ch"><span class="pill teal">Test</span><span class="conf">Confidence: high</span></div>
-          <h3>Order MET amplification and HER2 testing on tissue</h3>
-          <p class="why"><b>Why:</b> guideline lists MET amp as a common osimertinib resistance path; not reported.</p>
-          <p class="ev">Evidence: <code>kb:resistance-testing</code> <code>pt:ngs-negatives</code></p>
-          <div class="critic ok">Safety-critic: passed</div>
-          <div class="act"><button data-d="approve" class="btn">Approve</button><button data-d="modify" class="btn ghost">Modify</button><button data-d="reject" class="btn ghost">Reject</button></div>
-        </article>
-        <article class="card" data-card="3">
-          <div class="ch"><span class="pill amber">Trial</span><span class="conf">Confidence: low</span></div>
-          <h3>Screen for recruiting EGFR-resistance trials</h3>
-          <p class="why"><b>Why:</b> 2 recruiting trials match EGFR C797S; none in Bangladesh yet (nearest: India, Thailand).</p>
-          <p class="ev">Evidence: <code>trial:NCT-demo-1</code> <code>trial:NCT-demo-2</code> (IDs come from the registry only)</p>
-          <div class="critic warn">Safety-critic: 1 note · travel feasibility unknown</div>
-          <div class="act"><button data-d="approve" class="btn">Approve</button><button data-d="modify" class="btn ghost">Modify</button><button data-d="reject" class="btn ghost">Reject</button></div>
-        </article>
-      </div>
-      <dialog id="reason"><form method="dialog"><h3>Reason required</h3><textarea id="rtext" rows="3" placeholder="e.g. patient prefers oral therapy"></textarea><menu><button value="cancel" class="btn ghost">Cancel</button><button value="ok" class="btn">Sign decision</button></menu></form></dialog>
-    </section>
-
-    <!-- 4 AUDIT -->
+    <section id="v-queue" class="view"></section>
+    <section id="v-patients" class="view"></section>
+    <section id="v-patient" class="view"></section>
+    <section id="v-cards" class="view"></section>
     <section id="v-audit" class="view">
       <header class="vh"><h1>Audit log</h1><p>Every decision is chained with SHA-256: changing one entry breaks every hash after it.</p></header>
-      <div class="table" id="auditT">
-        <div class="tr th"><span>Time</span><span>Card</span><span>Decision</span><span>Reason</span><span>Hash</span></div>
-      </div>
-      <p class="muted" id="auditEmpty">No decisions yet. Sign a card on the Recommendations page.</p>
+      <div class="table" id="auditT"><div class="tr th"><span>Time</span><span>Patient · card</span><span>Decision</span><span>Reason</span><span>Hash</span></div></div>
+      <p class="muted" id="auditEmpty" style="margin-top:12px">No decisions yet. Sign a card on any patient's recommendations.</p>
     </section>
-
-    <!-- 5 REPORT -->
-    <section id="v-report" class="view">
-      <header class="vh"><h1>Tumour-board pre-read · P-001</h1><p>One page for the board, ready to print. Generated from signed decisions only.</p></header>
-      <div class="panel report">
-        <p><b>Summary.</b> 55–59 y woman, EGFR ex19del NSCLC, progressive disease on 1st-line osimertinib after 14 months (RECIST +41%). New EGFR C797S on ctDNA.</p>
-        <p><b>Proposed plan (signed by Dr. Demo).</b> Carboplatin 460 mg + pemetrexed 750 mg; tissue MET/HER2 testing; trial screening.</p>
-        <p><b>Safety checks.</b> No interaction with amlodipine or omeprazole. Creatinine 3 days old (fresh). Critic flags: 0.</p>
-        <p><b>Evidence.</b> CIViC, ClinicalTrials.gov, curated knowledge pack v2026-11, DailyMed labels.</p>
-        <p class="muted">Decision support only. The treating oncologist decides.</p>
-        <button class="btn" onclick="window.print()">Print / save PDF</button>
-      </div>
-    </section>
+    <section id="v-report" class="view"></section>
+    <section id="v-how" class="view"></section>
+    <dialog id="reason"><form method="dialog"><h3>Reason required</h3><textarea id="rtext" rows="3" placeholder="e.g. patient prefers oral therapy"></textarea><menu><button value="cancel" class="btn ghost">Cancel</button><button value="ok" class="btn">Sign decision</button></menu></form></dialog>
   </main>
   </div>
 </div>
+<script src="data.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
